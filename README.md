@@ -1,50 +1,73 @@
-# Unity FPS Games
+# Unity FPS Game
 
-A collection of first-person shooter projects developed in Unity.
+A first-person shooter game developed in Unity featuring exploration, combat, collectibles, boss encounters, and environment design.
 
-## Medieval FPS Adventure
+## Overview
 
-A first-person shooter game set in a medieval world consisting of five unique areas: Dungeon, Cave, Square, Village, and Forest.
+The game takes place in a medieval fantasy world consisting of five unique areas: Dungeon, Cave, Square, Village, and Forest. Players explore different environments, collect items, defeat enemies, and progress through increasingly challenging encounters.
 
-### Features
+## Features
 
 * First-person combat system
 * Multiple enemy types
-* Coin and potion collection system
-* Health bar and player health system
-* Boss battles
-* Terrain sculpting and environment design
-* Dynamic lighting for different zones
-* Particle effects
-* Background music and atmosphere design
-* Animated NPC animals
-
-### Gameplay
-
-The player takes the role of a runaway slave who escapes from a dungeon and explores a dangerous abandoned world. Each area contains unique enemies, collectibles, environmental storytelling, and different visual themes. The journey ends with a battle against the ghost responsible for the city's downfall.
-
-## Fantasy FPS Prototype
-
-A fantasy-themed FPS prototype featuring multiple enemy types, collectibles, bosses, and progression through different areas.
-
-### Features
-
-* Enemy health system
-* Guard, Goblin, Zombie, Creature, and Ghost enemies
-* Boss encounters
 * Coin collection system
 * Health potion system
-* Player health bar
-* Enemy chase behavior
-* Light toggle mechanic
+* Health bar UI
+* Boss battles
+* Enemy AI and chase mechanics
+* Terrain sculpting and environment design
+* Dynamic lighting
 * Particle effects
-* Background music
 * Animated NPC animals
+* Background music and atmospheric audio
+* Exploration-based gameplay
 
-### Gameplay
+## Areas
 
-Players explore several interconnected areas while collecting coins and health potions, fighting enemies, and defeating powerful bosses. Each enemy type has unique health values and behaviors. The final objective is to defeat the ghost guarding the cabin hidden deep within the forest.
+### Dungeon
+
+The starting area of the game. Players must escape from guards while collecting coins and exploring the island environment.
+
+### Cave
+
+A dangerous area filled with goblins and health potions. The environment uses custom lighting and environmental assets to create atmosphere.
+
+### Square
+
+A temple-like zone containing a powerful creature guarding a valuable collectible.
+
+### Village
+
+A medieval settlement populated by zombies, houses, farms, and animated animals. Players can explore buildings and search for collectibles.
+
+### Forest
+
+The final area of the game featuring the main antagonist, a powerful ghost hidden deep within the woods.
+
+## Enemy Types
+
+* Guard
+* Goblin
+* Zombie
+* Creature
+* Ghost Boss
+
+Each enemy features different behaviors and challenges for the player.
+
+## Gameplay Systems
+
+* Health System
+* Collectible Items
+* Enemy AI
+* Dynamic Lighting
+* Particle Effects
+* Environmental Audio
+* Exploration Mechanics
+
+## Gameplay Video
+
+Gameplay footage will be added here.
 
 ## Gallery
 
-Gameplay screenshots and videos will be added here.
+Screenshots will be added here.
