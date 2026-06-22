@@ -66,7 +66,10 @@ Each enemy features different behaviors and challenges for the player.
 
 ## Gameplay Video
 
-Gameplay footage will be added here.
+Watch the gameplay video here:
+
+https://drive.google.com/file/d/1mkbYTLLyfxMsDr4o-pZv3L89xvppUir1/view?usp=sharing
+
 
 ## Gallery
 
